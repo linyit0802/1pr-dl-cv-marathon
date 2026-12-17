@@ -1,4 +1,4 @@
-# AGENTS.md — 1pr-DL-CVMarathon
+# AGENTS.md — 1pr-dl-cv-marathon
 
 跨 AI agent（Codex / Claude Code）協作入口。**規範正本為 `CLAUDE.md`，本檔為摘要；兩者衝突時以 `CLAUDE.md` 為準。**
 

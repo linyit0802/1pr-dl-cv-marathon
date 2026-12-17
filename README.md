@@ -1,4 +1,4 @@
-# 1pr-DL-CVMarathon
+# 1pr-dl-cv-marathon
 
 > **狀態：已完結的歷史學習專案（archived）**
 > 2020 年（commit 期間 2020-09 ～ 2020-12）完成的百日馬拉松線上課程作業集，內容為 Cupoy 風格的機器學習／深度學習課綱（Day 1 從 MSE/MAE 起步，Day 100 以 Transfer Learning 收尾）。純 Jupyter Notebook 作業存檔，無程式庫、無部署，不再更新。
@@ -32,7 +32,7 @@
 ## 專案結構
 
 ```
-1pr-DL-CVMarathon/
+1pr-dl-cv-marathon/
 ├── Day_001_HW.ipynb ~ Day_066_HW.ipynb   # ML 基礎、特徵工程、非監督式學習
 ├── Day66-*.ipynb ~ Day75-*.ipynb          # Keras 入門
 ├── Day076_HW.ipynb ~ Day091_*.ipynb       # DL 訓練技巧、CV 入門
